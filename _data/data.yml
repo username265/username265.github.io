@@ -14,7 +14,7 @@ sidebar:
   email: yyy@dankook.ac.kr
   phone:
   website: "https://blog.naver.com/identity265"
-  linkedin: younsoo-k-18253b3b2
+  linkedin: younsookim-65ys
   github: username265
   telegram:
   bitbucket:
@@ -42,8 +42,9 @@ career-profile:
   summary: |
     I am an undergraduate student majoring in Electrical and Electronic Engineering at Dankook University.
 
-    My interests include electronic circuits, embedded systems, sensor technologies, data analysis, and semiconductor manufacturing processes. Through academic coursework and engineering projects, I have gained hands-on experience in hardware development, sensor integration, and signal processing.
-
+    My interests lie in hardware development, embedded systems, and semiconductor manufacturing processes. 
+    Through academic coursework and engineering projects, I have gained hands on experience in system design, hardware implementation, and performance optimization.
+    
     I aim to continue developing my technical expertise and become an engineer capable of solving complex problems and improving system reliability.
 
 
@@ -83,7 +84,16 @@ projects:
         As team leader, coordinated system integration and performance testing, and received an Excellence Award at the 2026 Advanced Mobility Global Contest.
 
 
-    - title: "FFT-Based Analysis and FIR Filtering of Ultrasound RF Signals<br>"
+    - title: "SoC Based Neural Network Accelerator Design and Optimization<br>"
+      tagline: >-
+      Optimized a Neural Network Accelerator (NNA) for neural network inference on an ARM Cortex-M0-based SoC. 
+      Analyzed the trade-off between computational speed and circuit area by varying MAC parallelism. 
+      Implemented layer fusion, signed-digit encoding, compressor trees, double buffering, and FSM optimization to address architectural and data processing bottlenecks. 
+      Further optimized data transfer instructions and software loop structures. 
+      Through iterative simulations and Yosys synthesis, evaluated the performance and area of multiple design candidates, achieving a 93.62% reduction in acceleration cycles and a 14.89× improvement in the PPA metric over the baseline design.
+
+
+    - title: "FFT Based Analysis and FIR Filtering of Ultrasound RF Signals<br>"
       tagline: >-
         Analyzed ultrasound RF data using MATLAB and improved image quality through digital filtering.
         Performed FFT-based frequency analysis and designed a 50th-order FIR bandpass filter and a 100th-order FIR bandstop filter.
